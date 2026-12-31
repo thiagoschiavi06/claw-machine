@@ -3,6 +3,8 @@
 Jogo da máquina de garra no navegador: posicione a garra, desça no
 momento certo e tente fisgar o prêmio.
 
+> ▶️ **[Jogar agora](https://thiagoschiavi06.github.io/claw-machine/)**
+
 ## Sobre o projeto
 
 Mini-jogo feito com HTML, CSS e JavaScript puro, recriando a máquina
@@ -14,10 +16,6 @@ de pelúcias dos fliperamas direto na página.
 - CSS
 - JavaScript
 
-## Como jogar
-
-Abra o `index.html` no navegador, ou ative o GitHub Pages nas
-configurações do repositório para publicar o jogo.
 
 ---
 
